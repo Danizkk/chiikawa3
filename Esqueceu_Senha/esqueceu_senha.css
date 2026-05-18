@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff7fb;
+    color:#333;
+}
+
+header{
+    background:#ffb6d9;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    color:white;
+    font-size:40px;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    background:#ff7eb6;
+    padding:10px 15px;
+    border-radius:10px;
+    margin:5px;
+    display:inline-block;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#ff4f9a;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+.banner{
+    width:45%;
+    border-radius:20px;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    border-radius:15px;
+}
+
+.card h2{
+    margin:15px 0;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    background:#ff7eb6;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff4f9a;
+}
+
+form{
+    background:white;
+    max-width:400px;
+    margin:30px auto;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+form h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+footer{
+    background:#ffb6d9;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+
+.detalhes{
+    text-align:center;
+}
+
+.detalhes img{
+    width:300px;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.lista-links{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:400px;
+    margin:auto;
+}
+
+.lista-links a{
+    text-align:center;
+    text-decoration:none;
+    background:#ff7eb6;
+    color:white;
+    padding:15px;
+    border-radius:15px;
+}
+
+.lista-links a:hover{
+    background:#ff4f9a;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:28px;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+    }
+
+    nav a{
+        display:block;
+    }
+}
